@@ -13,7 +13,8 @@ export const router = createBrowserRouter([
     path: "/",
     Component: DashboardLayout,
     children: [
-      { index: true, Component: DashboardOverview },
+      {index: true, Component: DashboardOverview},
+      {path: "hotel-manager-dashboard", Component: DashboardOverview},
       { path: "rooms", Component: RoomManagement },
       { path: "reservations", Component: ReservationManagement },
       { path: "guests", Component: GuestManagement },
